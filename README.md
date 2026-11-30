@@ -51,3 +51,13 @@ Implemented a **Bronze-Silver-Gold medallion architecture** on Databricks:
 | File | Description |
 |------|-------------|
 | `wdi_analysis.ipynb` | Full Databricks notebook with pipeline and visualizations |
+
+
+## Limitations and next steps
+
+- The World Bank file includes regional groups (e.g. "World", "Euro area")
+  alongside countries; some averages include them. Next step: filter to
+  countries only using the Region column in WDICountry.
+- All data comes from World Bank files (WDIData, WDICountry, WDISeries and
+  notes files) - multiple files, one source.
+- The education-spending vs literacy chart shows correlation, not causation.
